@@ -1,7 +1,18 @@
-- 👋 Hi, I'm @Bedolator
-- 👀 I'm interested in AI programming of all kinds; Education, Health, Transportation, Finance, Marketing, Sales, Media, Entertainment, and Security.
-- 🌱 I'm currently learning with Phython.
-- 💞️ I'm looking to collaborate on AI projects.
-- 📫 How to contact me. My email: jordicelaya2019@gmail.com
-- 😄 Pronouns: Celaya or Bedolo.
-- ⚡ Fun fact: I love ducks
+# Hey, I'm icryeasily.
+
+I'm a developer interested in artificial intelligence, software engineering and open-source projects.
+
+### About me
+
+- Building AI tools, web applications and experimental software.
+- Working with Python, JavaScript and emerging technologies.
+- Interested in machine learning, automation and cybersecurity.
+- Open to collaborations and new projects.
+
+### Contact
+
+- Email: [whyalwaysme2223@gmail.com](mailto:whyalwaysme2223@gmail.com)
+
+---
+
+I also like ducks. 🦆
