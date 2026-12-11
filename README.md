@@ -15,4 +15,4 @@ I'm a developer interested in artificial intelligence, software engineering and 
 
 ---
 
-I also like ducks. 🦆
+*i use "icryeasily" username for everything, im not depressed, dont worry, lol 😭✌️
